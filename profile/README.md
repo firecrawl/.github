@@ -1,8 +1,8 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/mendableai/firecrawl/main/img/firecrawl_logo.png" alt="Firecrawl Logo" height="120">
+  <img src="https://raw.githubusercontent.com/firecrawl/firecrawl/main/img/firecrawl_logo.png" alt="Firecrawl Logo" height="120">
   
-  <h3>Search, scrape, and clean the web for AI agents</h3>
-  <p>The web data API for AI agents. Live web in. Clean context out.</p>
+  <h3>Knowledge infrastructure to make your agents smarter</h3>
+  <p>Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else. On the web, your agent can search, read any page and act on it. In Alexandria, it calls data providers for company filings, court records, research papers and more, and gets the answer from the source. It's one account and one key, and it works in the tools you already use.</p>
   
   <a href="https://firecrawl.dev">
     <img src="https://img.shields.io/badge/🚀_Get_Started-FF6B35?style=for-the-badge" alt="Get Started">
@@ -18,17 +18,17 @@
 <br>
 
 <div align="center">
-  <a href="https://github.com/mendableai/firecrawl/blob/main/LICENSE">
-    <img src="https://img.shields.io/github/license/mendableai/firecrawl" alt="License">
+  <a href="https://github.com/firecrawl/firecrawl/blob/main/LICENSE">
+    <img src="https://img.shields.io/github/license/firecrawl/firecrawl" alt="License">
   </a>
-  <a href="https://github.com/mendableai/firecrawl/stargazers">
-    <img src="https://img.shields.io/github/stars/mendableai/firecrawl?style=social" alt="GitHub Stars">
+  <a href="https://github.com/firecrawl/firecrawl/stargazers">
+    <img src="https://img.shields.io/github/stars/firecrawl/firecrawl?style=social" alt="GitHub Stars">
   </a>
   <a href="https://pepy.tech/project/firecrawl-py">
     <img src="https://static.pepy.tech/badge/firecrawl-py" alt="Python Downloads">
   </a>
-  <a href="https://x.com/firecrawl_dev">
-    <img src="https://img.shields.io/twitter/follow/firecrawl_dev?style=social" alt="Follow on X">
+  <a href="https://x.com/firecrawl">
+    <img src="https://img.shields.io/twitter/follow/firecrawl?style=social" alt="Follow on X">
   </a>
 </div>
 
@@ -36,24 +36,19 @@
 
 ## Why Firecrawl?
 
-AI agents need clean, current web context to do real work: research, deep research, answering questions with live sources, monitoring, competitive intelligence, dataset building, enrichment, KYC, and signup pre-fill. Every step is hard. Pages are noisy, sites are dynamic, PDFs are messy, scrapers break.
-
-Firecrawl is how AI agents turn the live web into something they can use:
-
-**Find → Extract → Clean → Use**
-
-Search is the front door. Scrape and Parse turn sources into clean context. Interact handles dynamic pages. Crawl and Map go deeper. The API is how teams build with Firecrawl in production. MCP, CLI, Skills, and Workflows bring Firecrawl into AI agent workflows.
+People now hand their agents real jobs, not just questions. On the open web alone, an agent sees only part of the picture. Firecrawl gives it the live web and the sources behind it.
 
 ## What Firecrawl does
 
 | Endpoint | Job |
 | --- | --- |
 | **Search** | Find fresh, relevant sources from the live web in one call. Same call can scrape them. |
-| **Scrape** | Turn any URL into clean Markdown or structured JSON. Works on JS-heavy pages, anti-bot, and geo-sensitive sites. |
+| **Scrape** | Get any page as clean Markdown or structured JSON. Works on JavaScript-heavy and dynamic pages. |
 | **Parse** | Convert PDFs and documents into usable text. |
 | **Crawl** | Walk a site to build a corpus. |
 | **Map** | Discover site structure fast. |
 | **Interact** | Click, scroll, fill, log in, wait. For when Scrape isn't enough. |
+| **Alexandria** | Firecrawl Alexandria. Data providers your agent can call, like company filings, court records and research papers. |
 
 One API, one output format, one compliance posture. Token-efficient Markdown by default, with headers, footers, and ads stripped. Plus JSON extraction with schemas, summary mode, highlight mode, and question mode.
 
@@ -61,18 +56,17 @@ One API, one output format, one compliance posture. Token-efficient Markdown by 
 
 - **Compliance-grade by default.** ZDR, DPA, US data residency, SOC 2 Type 2. Built for buyers who can't store payloads.
 - **Sub-3-second scrape on real-world pages.** Latency matters at every step in the AI agent loop, not just discovery.
-- **Replaces the multi-vendor stack.** Teams consolidate from Puppeteer, Playwright, Bright Data, Zyte, SerpAPI, and Exa onto a single Firecrawl API.
 - **Direct support and shared Slack.** Every enterprise pilot ships with a named success engineer.
 
 ## Our Core Ecosystem
 
 ### Main Repository
-<a href="https://github.com/mendableai/firecrawl">
-  <img align="right" src="https://img.shields.io/github/stars/mendableai/firecrawl?style=for-the-badge&logo=github&logoColor=white&label=Stars&color=FF6B35" alt="Stars">
+<a href="https://github.com/firecrawl/firecrawl">
+  <img align="right" src="https://img.shields.io/github/stars/firecrawl/firecrawl?style=for-the-badge&logo=github&logoColor=white&label=Stars&color=FF6B35" alt="Stars">
 </a>
 
-**[firecrawl](https://github.com/mendableai/firecrawl)** — Core API & SDK  
-The open-source web data API for AI agents. Search, Scrape, Parse, Crawl, Map, and Interact in one API family.
+**[firecrawl](https://github.com/firecrawl/firecrawl)**  
+The core API, self-hosted server and SDKs.
 
 <br clear="right"/>
 
@@ -87,12 +81,12 @@ The production interface. Get an API key and start running Search, Scrape, Parse
 <br clear="right"/>
 
 ### MCP Server
-<a href="https://github.com/mendableai/firecrawl-mcp-server">
+<a href="https://github.com/firecrawl/firecrawl-mcp-server">
   <img align="right" src="https://img.shields.io/badge/MCP_Server-4A90E2?style=for-the-badge&logo=server&logoColor=white" alt="MCP Server">
 </a>
 
-**[firecrawl-mcp-server](https://github.com/mendableai/firecrawl-mcp-server)** — Model Context Protocol Server  
-Bring Firecrawl into Claude Code, Cursor, Antigravity, and any MCP-compatible client. AI assistants increasingly route to Firecrawl over their native fetch tools.
+**[firecrawl-mcp-server](https://github.com/firecrawl/firecrawl-mcp-server)** — Model Context Protocol Server  
+Bring Firecrawl into Claude Code, Cursor, Antigravity, and any MCP-compatible client.
 
 <br clear="right"/>
 
@@ -142,13 +136,13 @@ Repeatable Firecrawl-powered deliverables: deep research, SEO audits, QA reports
   <a href="https://discord.com/invite/gSmWdAkdwd">
     <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord">
   </a>
-  <a href="https://x.com/firecrawl_dev">
+  <a href="https://x.com/firecrawl">
     <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X">
   </a>
   <a href="https://www.linkedin.com/company/104100957/">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
   </a>
-  <a href="https://github.com/mendableai/firecrawl/discussions">
+  <a href="https://github.com/firecrawl/firecrawl/discussions">
     <img src="https://img.shields.io/badge/GitHub_Discussions-181717?style=for-the-badge&logo=github&logoColor=white" alt="Discussions">
   </a>
   <a href="https://docs.firecrawl.dev">
@@ -160,13 +154,13 @@ Repeatable Firecrawl-powered deliverables: deep research, SEO audits, QA reports
 
 <div align="center">
   <p>
-    <strong>Live web in. Clean context out.</strong><br>
+    <strong>Knowledge infrastructure to make your agents smarter.</strong><br>
     <a href="https://firecrawl.dev">Get your API key</a> and start in minutes.
   </p>
   
   <br>
   
-  <a href="https://github.com/mendableai/firecrawl">Star the main repo</a> • 
+  <a href="https://github.com/firecrawl/firecrawl">Star the main repo</a> • 
   <a href="https://firecrawl.dev/playground">Try the playground</a> • 
   <a href="https://docs.firecrawl.dev">Read the docs</a>
 </div>
