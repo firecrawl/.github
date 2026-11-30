@@ -2,7 +2,7 @@
   <img src="https://raw.githubusercontent.com/firecrawl/firecrawl/main/img/firecrawl_logo.png" alt="Firecrawl Logo" height="120">
   
   <h3>Knowledge infrastructure to make your agents smarter</h3>
-  <p>Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else. On the web, your agent can search, read any page and act on it. In Alexandria, it calls data providers for company filings, court records, research papers and more, and gets the answer from the source. It's one account and one key, and it works in the tools you already use.</p>
+  <p>Firecrawl connects your agents to the web, and to <a href="https://alexandria.firecrawl.dev">Alexandria</a>, our library of everything else.</p>
   
   <a href="https://firecrawl.dev">
     <img src="https://img.shields.io/badge/🚀_Get_Started-FF6B35?style=for-the-badge" alt="Get Started">
@@ -38,6 +38,14 @@
 
 People now hand their agents real jobs, not just questions. On the open web alone, an agent sees only part of the picture. Firecrawl gives it the live web and the sources behind it.
 
+On the web, your agent can search, read any page and act on it. In Alexandria, it calls data providers for company filings, court records, research papers and more, and gets the answer from the source. It's one account and one key, and it works in the tools you already use.
+
+**Try it now**, with no signup or API key:
+
+```bash
+npx -y firecrawl-cli@latest scrape https://firecrawl.dev
+```
+
 ## What Firecrawl does
 
 | Endpoint | Job |
@@ -55,7 +63,6 @@ One API, one output format, one compliance posture. Token-efficient Markdown by 
 ## Built for production
 
 - **Compliance-grade by default.** ZDR, DPA, US data residency, SOC 2 Type 2. Built for buyers who can't store payloads.
-- **Sub-3-second scrape on real-world pages.** Latency matters at every step in the AI agent loop, not just discovery.
 - **Direct support and shared Slack.** Every enterprise pilot ships with a named success engineer.
 
 ## Our Core Ecosystem
@@ -75,8 +82,32 @@ The core API, self-hosted server and SDKs.
   <img align="right" src="https://img.shields.io/badge/Cloud_API-FF6B35?style=for-the-badge&logo=cloud&logoColor=white" alt="Cloud API">
 </a>
 
-**[Firecrawl](https://firecrawl.dev)** — Hosted API Service  
-The production interface. Get an API key and start running Search, Scrape, Parse, Crawl, Map, and Interact in minutes. Reliable, scalable, compliance-grade by default.
+**[Firecrawl](https://firecrawl.dev)**  
+The production interface. Get an API key and start running Search, Scrape, Parse, Crawl, Map, Interact and Alexandria in minutes. Reliable, scalable, compliance-grade by default.
+
+<br clear="right"/>
+
+### Alexandria
+<a href="https://alexandria.firecrawl.dev">
+  <img align="right" src="https://img.shields.io/badge/Alexandria-FF4D00?style=for-the-badge&logo=bookstack&logoColor=white" alt="Alexandria">
+</a>
+
+**[Firecrawl Alexandria](https://alexandria.firecrawl.dev)**  
+Firecrawl Alexandria is a library of data providers for your agents. Filings, court records, research papers and more, from the source, not a page about it. Same account, same key.
+
+<br clear="right"/>
+
+### Firecrawl Local
+<a href="https://github.com/firecrawl/firecrawl/tree/main/apps/local">
+  <img align="right" src="https://img.shields.io/badge/Local-333333?style=for-the-badge&logo=rust&logoColor=white" alt="Firecrawl Local">
+</a>
+
+**[Firecrawl Local](https://github.com/firecrawl/firecrawl/tree/main/apps/local)**  
+One binary on your own machine. Clean Markdown, an MCP server for your agent, and the Firecrawl API on localhost.
+
+```bash
+cargo install firecrawl-local
+```
 
 <br clear="right"/>
 
@@ -85,8 +116,8 @@ The production interface. Get an API key and start running Search, Scrape, Parse
   <img align="right" src="https://img.shields.io/badge/MCP_Server-4A90E2?style=for-the-badge&logo=server&logoColor=white" alt="MCP Server">
 </a>
 
-**[firecrawl-mcp-server](https://github.com/firecrawl/firecrawl-mcp-server)** — Model Context Protocol Server  
-Bring Firecrawl into Claude Code, Cursor, Antigravity, and any MCP-compatible client.
+**[firecrawl-mcp-server](https://github.com/firecrawl/firecrawl-mcp-server)**  
+Firecrawl MCP server. Search, scrape and interact with the web, plus Firecrawl Alexandria, our library of everything else, from Claude Code, Cursor, Antigravity or any MCP client.
 
 <br clear="right"/>
 
@@ -95,7 +126,7 @@ Bring Firecrawl into Claude Code, Cursor, Antigravity, and any MCP-compatible cl
   <img align="right" src="https://img.shields.io/badge/CLI-50C878?style=for-the-badge&logo=gnubash&logoColor=white" alt="CLI">
 </a>
 
-**[firecrawl/cli](https://github.com/firecrawl/cli)** — Command-Line Interface  
+**[firecrawl/cli](https://github.com/firecrawl/cli)**  
 Search, scrape, interact, crawl, and map directly from the terminal. One command sets up the CLI, authenticates, and installs Firecrawl skills across every detected AI coding agent:
 
 ```bash
@@ -109,7 +140,7 @@ npx -y firecrawl-cli@latest init --all --browser
   <img align="right" src="https://img.shields.io/badge/Skills-9061FF?style=for-the-badge&logo=anthropic&logoColor=white" alt="Skills">
 </a>
 
-**[firecrawl/skills](https://github.com/firecrawl/skills)** — Agent Skills for Build and Live Web Work  
+**[firecrawl/skills](https://github.com/firecrawl/skills)**  
 Drop-in skills for Claude Code, Cursor, and OpenAI Codex following the [Agent Skills](https://agentskills.io) format. Teach AI coding agents how to use the Firecrawl CLI for live web work and how to integrate `/scrape`, `/search`, `/interact`, and `/parse` into application code.
 
 <br clear="right"/>
@@ -119,7 +150,7 @@ Drop-in skills for Claude Code, Cursor, and OpenAI Codex following the [Agent Sk
   <img align="right" src="https://img.shields.io/badge/Workflows-EB3424?style=for-the-badge&logo=workflow&logoColor=white" alt="Workflows">
 </a>
 
-**[firecrawl/firecrawl-workflows](https://github.com/firecrawl/firecrawl-workflows)** — Outcome-Focused Agent Skills  
+**[firecrawl/firecrawl-workflows](https://github.com/firecrawl/firecrawl-workflows)**  
 Repeatable Firecrawl-powered deliverables: deep research, SEO audits, QA reports, lead lists, knowledge bases, competitive intel, dashboard reporting, and design-system extraction. Use when an agent should produce a finished artifact, not just call an API.
 
 <br clear="right"/>
